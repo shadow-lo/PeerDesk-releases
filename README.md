@@ -8,7 +8,7 @@
 
 Karşı tarafın ID'sini yaz, o onaylasın, bağlan. Hesap yok, abonelik yok, arada şirket sunucusu yok.
 
-<a href="https://github.com/shadow-lo/PeerDesk-releases/releases/latest/download/PeerDesk-setup.exe"><img src="https://img.shields.io/badge/İndir-Windows%2010%2F11-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Windows için indir" /></a>
+<a href="https://github.com/shadow-lo/PeerDesk-releases/releases/latest"><img src="https://img.shields.io/badge/İndir-Windows%2010%2F11-2563eb?style=for-the-badge&logo=windows&logoColor=white" alt="Windows için indir" /></a>
 
 <sub>Tek dosya, ~6 MB · 64 bit · <a href="https://github.com/shadow-lo/PeerDesk-releases/releases">Tüm sürümler</a> · <a href="https://github.com/shadow-lo/PeerDesk">Kaynak kodu</a></sub>
 
@@ -22,7 +22,7 @@ Karşı tarafın ID'sini yaz, o onaylasın, bağlan. Hesap yok, abonelik yok, ar
 
 ## Üç adımda bağlan
 
-1. **İki bilgisayara da kur.** Yukarıdaki düğmeden indir, çalıştır. Kurulum kendi kendine biter.
+1. **İki bilgisayara da kur.** Yukarıdaki düğmeye bas, açılan sayfadan `PeerDesk-setup.exe` dosyasını indir ve çalıştır. Kurulum kendi kendine biter.
 2. **ID'ni paylaş.** Ana ekrandaki ID'yi kopyala ve bağlanacak kişiye gönder.
 3. **Onayla.** Karşı taraf ID'ni yazıp bağlan dediğinde ekranına istek gelir. Neye izin vereceğini seç, kabul et.
 
